@@ -1,5 +1,8 @@
 # sz_simple_redoer
 
+> **Archived.** This example is for the Senzing® SDK v3. For v4, use [sz_simple_redoer-v4](https://github.com/brianmacy/sz_simple_redoer-v4), or [sz_queue_combined_consumer](https://github.com/brianmacy/sz_queue_combined_consumer) with `--redo-percent 100`.
+
+
 # Overview
 Simple parallel redo processor using the Senzing API and is meant to provide developers with a simple starting point for a simple, scalable redo processor.  This took 15minutes to adapt from the sz_sqs_consumer project.
 
